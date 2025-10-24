@@ -5,7 +5,7 @@ import (
 	"net/http"
 
 	"github.com/go-chi/chi"
-	"github.com/jmoc3/API-with-go/internal/handlers"
+	"github.com/jmoc3/apiGo/internal/handlers"
 	log "github.com/sirupsen/logrus"
 )
 

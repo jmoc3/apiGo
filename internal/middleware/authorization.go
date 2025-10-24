@@ -4,8 +4,8 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/jmoc3/API-with-go/api"
-	"github.com/jmoc3/API-with-go/internal/tools"
+	"github.com/jmoc3/apiGo/api"
+	"github.com/jmoc3/apiGo/internal/tools"
 	log "github.com/sirupsen/logrus"
 )
 
